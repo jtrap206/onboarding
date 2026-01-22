@@ -1,0 +1,20 @@
+import 'package:flutter/material.dart';
+
+const Color kcPrimaryColor = Color(0xFF9600FF);
+const Color kcPrimaryColorDark = Color(0xFF300151);
+const Color kcDarkGreyColor = Color(0xFF1A1B1E);
+const Color kcMediumGrey = Color(0xFF474A54);
+const Color kcLightGrey = Color.fromARGB(255, 187, 187, 187);
+const Color kcVeryLightGrey = Color(0xFFE3E3E3);
+const Color kcBackgroundColor = kcDarkGreyColor;
+const Color kcBlackColor = Color(0xFF000000);
+const Color kcGreyColor = Color(0xFF64676F);
+const Color kcGrey1Color = Color(0xFFF2F4F7);
+const Color kcTextFieldBorderColor = Color(0xFFD0D5DD);
+const Color kcWhiteColor = Color(0xFFFFFFFF);
+const Color kcGrey2Color = Color(0xFFF5F5F5);
+const Color kcBlueGreyColor = Color(0xFF224092);
+const Color kcUnselectedColor = Color(0xFF84888E);
+const Color kcTextColor = Color(0xFF344054);
+const Color kcPlaceholderColor = Color(0xFF768780);
+const Color kcRedColor = Color(0xFFED1E25);
